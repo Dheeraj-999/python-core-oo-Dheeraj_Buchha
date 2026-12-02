@@ -1,0 +1,16 @@
+[tool.uv.workspace]
+members = [
+    "t01-p01-electricity-bill-by-tariff-slabs",
+    "t01-p02-employee-payslip-generator",
+    "t01-p03-normalizing-vendor-price-feeds",
+    "t01-p04-type-safe-courier-rate-calculator",
+    "t01-p05-webhook-payload-validator-using-type-hints",
+]
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
