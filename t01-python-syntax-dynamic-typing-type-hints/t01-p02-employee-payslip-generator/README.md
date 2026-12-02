@@ -31,7 +31,7 @@ PF       : 6000.00
 Net pay  : 64000.00
 ```
 
-## Concepts Used
+## Concept Used
 
 - Variables and Data Types
 - User Input and Type Conversion
