@@ -1,44 +1,39 @@
 
 """
-Problem 1.1: Electricity Bill by Tariff Slabs
+Problem 1.2: Employee Payslip Generator
 
-Calculate the electricity bill based on units consumed.
-First 100 units are free.
-Next 100 units cost Rs. 2.50 per unit.
-Above 200 units cost Rs. 4.00 per unit.
-Fixed monthly charge is Rs. 50.
+Calculate employee gross salary, PF deduction and net salary.
+
+Gross Salary = Basic Salary + HRA
+PF = Basic Salary * PF Percentage / 100
+Net Pay = Gross Salary - PF
 """
 
-# Take electricity units from the user
-units = int(input("Units consumed: "))
+# Take employee details from the user
+name = input("Enter employee name: ")
 
-# Check whether the entered units are negative
-if units < 0:
-    print("Invalid input! Units cannot be negative.")
+basic = float(input("Enter basic salary: "))
+hra_pct = float(input("Enter HRA percentage: "))
+pf_pct = float(input("Enter PF percentage: "))
 
-else:
-    # Calculate energy charge based on tariff slabs
+# Calculate HRA amount
+hra = basic * hra_pct / 100
 
-    if units <= 100:
-        energy_charge = 0
+# Calculate gross salary
+gross = basic + hra
 
-    elif units <= 200:
-        energy_charge = (units - 100) * 2.50
+# PF is calculated only on basic salary
+pf = basic * pf_pct / 100
 
-    else:
-        # First 100 units are free.
-        # Next 100 units cost Rs. 2.50 each.
-        # Remaining units cost Rs. 4.00 each.
-        energy_charge = (100 * 2.50) + ((units - 200) * 4.00)
+# Calculate final take-home salary
+net_pay = gross - pf
 
-    # Add fixed monthly charge
-    fixed_charge = 50
+# Display employee payslip
+print("\n----- EMPLOYEE PAYSLIP -----")
 
-    # Calculate total payable amount
-    total = energy_charge + fixed_charge
+print(f"Employee : {name}")
+print(f"Gross    : {gross:.2f}")
+print(f"PF       : {pf:.2f}")
+print(f"Net pay  : {net_pay:.2f}")
 
-    # Display the formatted electricity bill
-    print(f"Units: {units}")
-    print(f"Energy charge: {energy_charge:.2f}")
-    print(f"Fixed charge: {fixed_charge:.2f}")
-    print(f"Total payable: {total:.2f}")
+# End of payslip generation
