@@ -1,4 +1,4 @@
-# Electricity Bill by Tariff Slabs
+# Electricity Bill by Tariff Slab
 
 ## Problem Description
 
@@ -44,6 +44,6 @@ Total payable: 500.00
 uv run python src/electricity_bill/main.py
 ```
 
-## Learning Outcome
+## Learning Outcomes
 
 Learned to implement slab-based pricing logic using conditional statements and display a formatted electricity bill using Python f-strings.
