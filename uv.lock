@@ -8,15 +8,20 @@ resolution-markers = [
 
 [manifest]
 members = [
+    "card-fraud-velocity-detector",
     "cinema-seats",
     "courier-rate",
+    "delivery-route-waypoints-with-tuples",
     "electricity-bill",
     "employee-payslip",
+    "hospital-opd-queue-manager",
     "in-stock-products",
     "log-analysis",
+    "multi-warehouse-stock-consolidation",
     "payment-validator",
     "revenue-aggregation",
     "salary-revision",
+    "social-network-follow-suggestions",
     "vendor-price",
 ]
 
@@ -120,6 +125,29 @@ wheels = [
 ]
 
 [[package]]
+name = "card-fraud-velocity-detector"
+version = "0.1.0"
+source = { editable = "t02-list-tuple-dict-set/t02-p05-card-fraud-velocity-detector" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "cinema-seats"
 version = "0.1.0"
 source = { editable = "t03-comprehensions/t03-p04-cinema-seat-availability-grid" }
@@ -184,6 +212,29 @@ dev = [
 ]
 
 [[package]]
+name = "delivery-route-waypoints-with-tuples"
+version = "0.1.0"
+source = { editable = "t02-list-tuple-dict-set/t02-p02-delivery-route-waypoints-with-tuples" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "electricity-bill"
 version = "0.1.0"
 source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs" }
@@ -210,6 +261,29 @@ dev = [
 name = "employee-payslip"
 version = "0.1.0"
 source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p02-employee-payslip-generator" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "hospital-opd-queue-manager"
+version = "0.1.0"
+source = { editable = "t02-list-tuple-dict-set/t02-p01-hospital-opd-queue-manager" }
 
 [package.dev-dependencies]
 dev = [
@@ -354,6 +428,29 @@ wheels = [
 name = "log-analysis"
 version = "0.1.0"
 source = { editable = "t03-comprehensions/t03-p03-suspicious-ip-extraction" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "multi-warehouse-stock-consolidation"
+version = "0.1.0"
+source = { editable = "t02-list-tuple-dict-set/t02-p03-multi-warehouse-stock-consolidation" }
 
 [package.dev-dependencies]
 dev = [
@@ -590,6 +687,29 @@ wheels = [
 name = "salary-revision"
 version = "0.1.0"
 source = { editable = "t03-comprehensions/t03-p02-department-wise-salary-revision" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "social-network-follow-suggestions"
+version = "0.1.0"
+source = { editable = "t02-list-tuple-dict-set/t02-p04-social-network-follow-suggestions" }
 
 [package.dev-dependencies]
 dev = [
