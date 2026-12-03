@@ -10,6 +10,11 @@ members = [
     "t02-list-tuple-dict-set/t02-p03-multi-warehouse-stock-consolidation",
     "t02-list-tuple-dict-set/t02-p04-social-network-follow-suggestions",
     "t02-list-tuple-dict-set/t02-p05-card-fraud-velocity-detector",
+    "t03-comprehensions/t03-p01-in-stock-product-listing",
+    "t03-comprehensions/t03-p02-department-wise-salary-revision",
+    "t03-comprehensions/t03-p03-suspicious-ip-extraction",
+    "t03-comprehensions/t03-p04-cinema-seat-availability-grid",
+    "t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation",
 ]
 
 [dependency-groups]
