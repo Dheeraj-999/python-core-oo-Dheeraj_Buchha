@@ -2,19 +2,31 @@
 
 # Topic 4 — Functions
 
-Focus: designing clear function APIs with defaults, keyword-only parameters,
-variadic arguments, multiple return values, first-class functions, closures
-and decorators.
+## Focus
+
+Designing clear function APIs with default, keyword-only and variadic
+parameters, returning related values, and using first-class functions,
+closures and decorators.
 
 ## Problems
 
-| #   | Problem                                                                       | Function Focus                        | Difficulty   |
-| --- | ----------------------------------------------------------------------------- | ------------------------------------- | ------------ |
-| 4.1 | [Forex Currency Converter](t04-p01-forex-currency-converter/)                 | Default and keyword-only arguments    | Easy         |
-| 4.2 | [Patient BMI Screening](t04-p02-patient-bmi-screening/)                       | Multiple return values and validation | Easy         |
-| 4.3 | [Multi-Channel Alert Dispatcher](t04-p03-multi-channel-alert-dispatcher/)     | `*args` and `**kwargs`                | Intermediate |
-| 4.4 | [Composable Discount Rules Engine](t04-p04-composable-discount-rules-engine/) | First-class functions and closures    | Intermediate |
-| 4.5 | [Resilient Exchange-Rate Client](t04-p05-resilient-exchange-rate-client/)     | Decorators, retries and TTL caching   | Hard         |
+| # | Problem | Function Focus | Difficulty |
+| - | ------- | -------------- | ---------- |
+| 4.1 | [Forex Currency Converter](t04-Functions/t04-p01-forex-currency-converter/) | Default and keyword-only arguments | Easy |
+| 4.2 | [Patient BMI Screening](t04-Functions/t04-p02-patient-bmi-screening/) | Multiple return values and validation | Easy |
+| 4.3 | [Multi-Channel Alert Dispatcher](t04-Functions/t04-p03-multi-channel-alert-dispatcher/) | `*args` and `**kwargs` | Intermediate |
+| 4.4 | [Composable Discount Rules Engine](t04-Functions/t04-p04-composable-discount-rules-engine/) | First-class functions and closures | Intermediate |
+| 4.5 | [Resilient Exchange-Rate Client](t04-Functions/t04-p05-resilient-exchange-rate-client/) | Decorators, retries and TTL caching | Hard |
+
+## Function Design Patterns
+
+| Need | Function feature | Example in this topic |
+| ---- | ---------------- | --------------------- |
+| Safe and clear options | Defaults and keyword-only parameters | Optional conversion fee |
+| Return related results | Tuple return value | BMI and category |
+| Accept a variable number of values | `*args` and `**kwargs` | Alert recipients and metadata |
+| Compose business logic | First-class functions and closures | Discount rule factories |
+| Add reusable call behavior | Decorators | Retry and TTL cache |
 
 ## How to Run
 
@@ -22,7 +34,7 @@ Each problem is an independent `uv` workspace member. Run it from its own
 folder, for example:
 
 ```bash
-cd t04-p01-forex-currency-converter
+cd t04-Functions/t04-p01-forex-currency-converter
 uv run forex-currency-converter
 ```
 
@@ -30,6 +42,140 @@ uv run forex-currency-converter
 
 - Design safe APIs with default and keyword-only parameters.
 - Validate function inputs and return related values together.
-- Use variadic arguments to support flexible dispatch APIs.
+- Use variadic arguments to support flexible internal APIs.
 - Compose reusable business rules with closures.
 - Build testable retry and cache decorators around external calls.
+
+---
+
+# Topic 3 — Comprehensions
+
+Focus: expressing filter, transform and group operations concisely, and
+knowing when a generator is the better choice.
+
+## Problems
+
+| # | Problem | Comprehension Focus | Difficulty |
+| - | ------- | ------------------- | ---------- |
+| 3.1 | [In-Stock Product Listing](t03-comprehensions/t03-p01-in-stock-product-listing/) | List comprehension with filter | Easy |
+| 3.2 | [Department-wise Salary Revision](t03-comprehensions/t03-p02-department-wise-salary-revision/) | Dict comprehension for bulk updates | Easy |
+| 3.3 | [Suspicious IP Extraction from Server Logs](t03-comprehensions/t03-p03-suspicious-ip-extraction/) | Set and dict comprehensions | Intermediate |
+| 3.4 | [Cinema Seat Availability Grid](t03-comprehensions/t03-p04-cinema-seat-availability-grid/) | Nested comprehensions and `zip(*grid)` | Intermediate |
+| 3.5 | [Memory-Efficient Revenue Aggregation](t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation/) | Generator expression vs list comprehension | Hard |
+
+## Choosing the Right Form
+
+| Goal | Use | Result |
+| ---- | --- | ------ |
+| Build a reusable list | List comprehension | Eager `list` |
+| Build a mapping | Dict comprehension | Eager `dict` |
+| Build a unique collection | Set comprehension | Eager `set` |
+| Flatten a 2D structure | Nested comprehension | Single flat result |
+| One-pass aggregation | Generator expression | Lazy iterator |
+
+Rule of thumb: use a comprehension when the result is the point; use a
+generator expression when the result is consumed once and the data is large.
+
+## How to Run
+
+Each problem is an independent `uv` workspace member. Run it from its own
+folder, for example:
+
+```bash
+cd t03-comprehensions/t03-p01-in-stock-product-listing
+uv run python -m in_stock_products.listing
+```
+
+## Learning Outcomes
+
+- Filter and transform records in a single readable expression.
+- Build dictionaries from existing mappings without mutating them.
+- Deduplicate and count log events with set and dict comprehensions.
+- Flatten 2D data and compute row/column aggregates.
+- Choose lazy generators to keep memory flat on large inputs.
+
+---
+
+# Topic 2 — List, Tuple, Dict and Set
+
+Focus: choosing the right built-in collection for the job, which is the most
+common design decision in everyday Python.
+
+## Problems
+
+| # | Problem | Collection Focus | Difficulty |
+| - | ------- | ---------------- | ---------- |
+| 2.1 | [Hospital OPD Queue Manager](t02-list-tuple-dict-set/t02-p01-hospital-opd-queue-manager/) | List as a queue; `pop(0)` is O(n) | Easy |
+| 2.2 | [Delivery Route Waypoints with Tuples](t02-list-tuple-dict-set/t02-p02-delivery-route-waypoints-with-tuples/) | Tuple immutability and unpacking | Easy |
+| 2.3 | [Multi-Warehouse Stock Consolidation](t02-list-tuple-dict-set/t02-p03-multi-warehouse-stock-consolidation/) | Dict merging with `dict.get()` | Intermediate |
+| 2.4 | [Social Network Follow Suggestions](t02-list-tuple-dict-set/t02-p04-social-network-follow-suggestions/) | Dict of sets and set difference | Intermediate |
+| 2.5 | [Card Fraud Velocity Detector](t02-list-tuple-dict-set/t02-p05-card-fraud-velocity-detector/) | Deque sliding windows and sets | Hard |
+
+## Choosing a Collection
+
+| Need | Collection | Why |
+| ---- | ---------- | --- |
+| Ordered sequence, fast append | `list` | Simple and cache-friendly |
+| Fixed record or coordinate | `tuple` | Immutable, hashable, safe to share |
+| Key to value lookup | `dict` | O(1) average lookup by key |
+| Unique items and fast membership | `set` | O(1) average membership and set algebra |
+| Fast queue / sliding window | `deque` | O(1) append and popleft |
+
+## How to Run
+
+Each problem is an independent `uv` workspace member. Run it from its own
+folder, for example:
+
+```bash
+cd t02-list-tuple-dict-set/t02-p01-hospital-opd-queue-manager
+uv run python -m hospital_opd_queue.queue_manager
+```
+
+## Learning Outcomes
+
+- Pick a collection based on the operations the problem performs most often.
+- Understand the complexity cost of list front operations and the `deque` fix.
+- Use tuples for immutable domain values.
+- Merge dictionaries safely and report low-stock items.
+- Model a small graph with a dict of sets.
+- Implement sliding-window fraud rules with per-card state.
+
+---
+
+# Topic 1: Python Syntax, Dynamic Typing and Type Hints
+
+## Overview
+
+This topic covers Python syntax, dynamic typing, control flow, operators,
+f-strings and type hints through five practical programming problems.
+
+## Problems Covered
+
+| # | Problem | Description | Concepts |
+| - | ------- | ----------- | -------- |
+| 1.1 | [Electricity Bill by Tariff Slabs](t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs/) | Calculate a bill from consumption slabs, fixed charges and validated input. | Conditions, operators, validation and f-strings |
+| 1.2 | [Employee Payslip Generator](t01-python-syntax-dynamic-typing-type-hints/t01-p02-employee-payslip-generator/) | Calculate gross salary, deductions and net salary. | Variables, data types, arithmetic and f-strings |
+| 1.3 | [Normalizing Vendor Price Feeds](t01-python-syntax-dynamic-typing-type-hints/t01-p03-normalizing-vendor-price-feeds/) | Normalize vendor prices provided as integers, floats, strings or `None`. | Dynamic typing, type checks, unions and `Decimal` |
+| 1.4 | [Type-Safe Courier Rate Calculator](t01-python-syntax-dynamic-typing-type-hints/t01-p04-type-safe-courier-rate-calculator/) | Calculate courier charges by service, weight, zone and insurance. | Type hints, `Literal`, `Decimal` and defaults |
+| 1.5 | [Webhook Payload Validator](t01-python-syntax-dynamic-typing-type-hints/t01-p05-webhook-payload-validator-using-type-hints/) | Validate payment webhook payloads with structured types. | `TypedDict`, `Literal`, optional fields and runtime validation |
+
+## Key Learning Outcomes
+
+- Use variables, data types, operators and conditional statements.
+- Handle values that arrive in different runtime types.
+- Write readable functions with useful type annotations.
+- Validate inputs and raise appropriate exceptions.
+- Use `Decimal` for accurate monetary calculations.
+- Apply mypy, Ruff and Black to improve code quality.
+
+## How to Run
+
+Each problem is an independent `uv` workspace member. Run it from its
+directory, for example:
+
+```bash
+cd t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs
+uv run python src/electricity_bill/main.py
+```
+
+See each problem's README for its exact module and examples.
