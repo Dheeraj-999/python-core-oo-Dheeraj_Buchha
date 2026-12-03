@@ -1,0 +1,28 @@
+[project]
+name = "delivery-route-waypoints-with-tuples"
+version = "0.1.0"
+description = "Delivery route waypoint handling with tuples"
+readme = "README.md"
+authors = [
+    { name = "Dheeraj Buchha", email = "dheerajbuchha2000@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+delivery-route-waypoints = "delivery_route_waypoints:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "delivery_route_waypoints"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
