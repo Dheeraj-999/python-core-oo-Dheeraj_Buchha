@@ -202,7 +202,6 @@ source = { editable = "t04-Functions/t04-p04-composable-discount-rules-engine" }
 dev = [
     { name = "black" },
     { name = "mypy" },
-    { name = "pytest" },
     { name = "ruff" },
 ]
 
@@ -212,7 +211,6 @@ dev = [
 dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -317,7 +315,6 @@ source = { editable = "t04-Functions/t04-p01-forex-currency-converter" }
 dev = [
     { name = "black" },
     { name = "mypy" },
-    { name = "pytest" },
     { name = "ruff" },
 ]
 
@@ -327,7 +324,6 @@ dev = [
 dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -507,7 +503,6 @@ source = { editable = "t04-Functions/t04-p03-multi-channel-alert-dispatcher" }
 dev = [
     { name = "black" },
     { name = "mypy" },
-    { name = "pytest" },
     { name = "ruff" },
 ]
 
@@ -517,7 +512,6 @@ dev = [
 dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -628,7 +622,6 @@ source = { editable = "t04-Functions/t04-p02-patient-bmi-screening" }
 dev = [
     { name = "black" },
     { name = "mypy" },
-    { name = "pytest" },
     { name = "ruff" },
 ]
 
@@ -638,7 +631,6 @@ dev = [
 dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -741,7 +733,6 @@ source = { editable = "t04-Functions/t04-p05-resilient-exchange-rate-client" }
 dev = [
     { name = "black" },
     { name = "mypy" },
-    { name = "pytest" },
     { name = "ruff" },
 ]
 
@@ -751,7 +742,6 @@ dev = [
 dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
-    { name = "pytest", specifier = ">=9.2.0" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
