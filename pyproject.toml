@@ -15,6 +15,11 @@ members = [
     "t03-comprehensions/t03-p03-suspicious-ip-extraction",
     "t03-comprehensions/t03-p04-cinema-seat-availability-grid",
     "t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation",
+    "t04-Functions/t04-p01-forex-currency-converter",
+    "t04-Functions/t04-p02-patient-bmi-screening",
+    "t04-Functions/t04-p03-multi-channel-alert-dispatcher",
+    "t04-Functions/t04-p04-composable-discount-rules-engine",
+    "t04-Functions/t04-p05-resilient-exchange-rate-client",
 ]
 
 [dependency-groups]
