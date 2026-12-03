@@ -17,6 +17,7 @@ members = [
     "t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation",
     "t04-Functions/t04-p01-forex-currency-converter",
     "t04-Functions/t04-p02-patient-bmi-screening",
+    "t04-Functions/t04-p03-multi-channel-alert-dispatcher",
 ]
 
 [dependency-groups]

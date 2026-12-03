@@ -18,6 +18,7 @@ members = [
     "hospital-opd-queue-manager",
     "in-stock-products",
     "log-analysis",
+    "multi-channel-alert-dispatcher",
     "multi-warehouse-stock-consolidation",
     "patient-bmi-screening",
     "payment-validator",
@@ -453,6 +454,29 @@ wheels = [
 name = "log-analysis"
 version = "0.1.0"
 source = { editable = "t03-comprehensions/t03-p03-suspicious-ip-extraction" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "multi-channel-alert-dispatcher"
+version = "0.1.0"
+source = { editable = "t04-Functions/t04-p03-multi-channel-alert-dispatcher" }
 
 [package.dev-dependencies]
 dev = [
