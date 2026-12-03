@@ -1,10 +1,10 @@
 [tool.uv.workspace]
 members = [
-    "t01-p01-electricity-bill-by-tariff-slabs",
-    "t01-p02-employee-payslip-generator",
-    "t01-p03-normalizing-vendor-price-feeds",
-    "t01-p04-type-safe-courier-rate-calculator",
-    "t01-p05-webhook-payload-validator-using-type-hints",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p02-employee-payslip-generator",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p03-normalizing-vendor-price-feeds",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p04-type-safe-courier-rate-calculator",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p05-webhook-payload-validator-using-type-hints",
     "t02-list-tuple-dict-set/t02-p01-hospital-opd-queue-manager",
     "t02-list-tuple-dict-set/t02-p02-delivery-route-waypoints-with-tuples",
     "t02-list-tuple-dict-set/t02-p03-multi-warehouse-stock-consolidation",
