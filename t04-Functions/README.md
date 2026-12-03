@@ -21,7 +21,7 @@ folder, for example:
 
 ```bash
 cd t04-p01-forex-currency-converter
-uv run python -m forex_converter.converter
+uv run forex-currency-converter
 ```
 
 ## Learning Outcomes

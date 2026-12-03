@@ -55,7 +55,7 @@ bmi_and_category(95, 1.70)
 ## How to Run
 
 ```bash
-uv run python -m patient_bmi_screening.screening
+uv run patient-bmi-screening
 ```
 
 ## Learning Outcome

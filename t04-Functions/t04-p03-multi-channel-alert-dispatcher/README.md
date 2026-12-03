@@ -71,7 +71,7 @@ notify(
 ## How to Run
 
 ```bash
-uv run python -m multi_channel_alert_dispatcher.dispatch
+uv run multi-channel-alert-dispatcher
 ```
 
 ## Learning Outcome

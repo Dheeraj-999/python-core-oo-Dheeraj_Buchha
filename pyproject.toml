@@ -19,6 +19,7 @@ members = [
     "t04-Functions/t04-p02-patient-bmi-screening",
     "t04-Functions/t04-p03-multi-channel-alert-dispatcher",
     "t04-Functions/t04-p04-composable-discount-rules-engine",
+    "t04-Functions/t04-p05-resilient-exchange-rate-client",
 ]
 
 [dependency-groups]

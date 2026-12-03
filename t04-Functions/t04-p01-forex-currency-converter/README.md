@@ -57,7 +57,7 @@ scenario and adds the fee.
 ## How to Run
 
 ```bash
-uv run python -m forex_currency_converter.converter
+uv run forex-currency-converter
 ```
 
 ## Learning Outcome
