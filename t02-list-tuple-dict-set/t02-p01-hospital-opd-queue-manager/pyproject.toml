@@ -1,0 +1,28 @@
+[project]
+name = "hospital-opd-queue-manager"
+version = "0.1.0"
+description = "Hospital OPD queue manager using list operations"
+readme = "README.md"
+authors = [
+    { name = "Dheeraj Buchha", email = "dheerajbuchha2000@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+hospital-opd-queue-manager = "hospital_opd_queue:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "hospital_opd_queue"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
