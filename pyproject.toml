@@ -1,10 +1,15 @@
 [tool.uv.workspace]
 members = [
-    "t01-p01-electricity-bill-by-tariff-slabs",
-    "t01-p02-employee-payslip-generator",
-    "t01-p03-normalizing-vendor-price-feeds",
-    "t01-p04-type-safe-courier-rate-calculator",
-    "t01-p05-webhook-payload-validator-using-type-hints",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p02-employee-payslip-generator",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p03-normalizing-vendor-price-feeds",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p04-type-safe-courier-rate-calculator",
+    "t01-python-syntax-dynamic-typing-type-hints/t01-p05-webhook-payload-validator-using-type-hints",
+    "t03-comprehensions/t03-p01-in-stock-product-listing",
+    "t03-comprehensions/t03-p02-department-wise-salary-revision",
+    "t03-comprehensions/t03-p03-suspicious-ip-extraction",
+    "t03-comprehensions/t03-p04-cinema-seat-availability-grid",
+    "t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation",
 ]
 
 [dependency-groups]

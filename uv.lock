@@ -8,10 +8,15 @@ resolution-markers = [
 
 [manifest]
 members = [
+    "cinema-seats",
     "courier-rate",
     "electricity-bill",
     "employee-payslip",
+    "in-stock-products",
+    "log-analysis",
     "payment-validator",
+    "revenue-aggregation",
+    "salary-revision",
     "vendor-price",
 ]
 
@@ -115,6 +120,29 @@ wheels = [
 ]
 
 [[package]]
+name = "cinema-seats"
+version = "0.1.0"
+source = { editable = "t03-comprehensions/t03-p04-cinema-seat-availability-grid" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "click"
 version = "8.5.1"
 source = { registry = "https://pypi.org/simple" }
@@ -135,7 +163,7 @@ wheels = [
 [[package]]
 name = "courier-rate"
 version = "0.1.0"
-source = { editable = "t01-p04-type-safe-courier-rate-calculator" }
+source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p04-type-safe-courier-rate-calculator" }
 
 [package.dev-dependencies]
 dev = [
@@ -158,7 +186,7 @@ dev = [
 [[package]]
 name = "electricity-bill"
 version = "0.1.0"
-source = { editable = "t01-p01-electricity-bill-by-tariff-slabs" }
+source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p01-electricity-bill-by-tariff-slabs" }
 
 [package.dev-dependencies]
 dev = [
@@ -181,7 +209,30 @@ dev = [
 [[package]]
 name = "employee-payslip"
 version = "0.1.0"
-source = { editable = "t01-p02-employee-payslip-generator" }
+source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p02-employee-payslip-generator" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "in-stock-products"
+version = "0.1.0"
+source = { editable = "t03-comprehensions/t03-p01-in-stock-product-listing" }
 
 [package.dev-dependencies]
 dev = [
@@ -300,6 +351,29 @@ wheels = [
 ]
 
 [[package]]
+name = "log-analysis"
+version = "0.1.0"
+source = { editable = "t03-comprehensions/t03-p03-suspicious-ip-extraction" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "mypy"
 version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
@@ -377,7 +451,7 @@ wheels = [
 [[package]]
 name = "payment-validator"
 version = "0.1.0"
-source = { editable = "t01-p05-webhook-payload-validator-using-type-hints" }
+source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p05-webhook-payload-validator-using-type-hints" }
 
 [package.dev-dependencies]
 dev = [
@@ -465,6 +539,29 @@ wheels = [
 ]
 
 [[package]]
+name = "revenue-aggregation"
+version = "0.1.0"
+source = { editable = "t03-comprehensions/t03-p05-memory-efficient-revenue-aggregation" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "ruff"
 version = "0.17.6"
 source = { registry = "https://pypi.org/simple" }
@@ -490,6 +587,29 @@ wheels = [
 ]
 
 [[package]]
+name = "salary-revision"
+version = "0.1.0"
+source = { editable = "t03-comprehensions/t03-p02-department-wise-salary-revision" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "pytest" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "typing-extensions"
 version = "4.16.0"
 source = { registry = "https://pypi.org/simple" }
@@ -501,7 +621,7 @@ wheels = [
 [[package]]
 name = "vendor-price"
 version = "0.1.0"
-source = { editable = "t01-p03-normalizing-vendor-price-feeds" }
+source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p03-normalizing-vendor-price-feeds" }
 
 [package.dev-dependencies]
 dev = [
