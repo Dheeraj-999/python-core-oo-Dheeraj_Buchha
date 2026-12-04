@@ -4,7 +4,7 @@ on:
   push:
     branches:
       - main
-      - feature/Virtual-environments-and-pip
+      - feature/t06-Virtual-environments-and-pip
   pull_request:
     branches:
       - main
