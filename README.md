@@ -1,5 +1,50 @@
 # python-core-oo-Dheeraj_Buchha
 
+# Topic 5 — Modules
+
+Focus: organizing reusable code into modules and packages, using imports and
+main guards, and loading code dynamically from configuration.
+
+## Problems
+
+| # | Problem | Module Focus | Difficulty |
+| - | ------- | ------------ | ---------- |
+| 5.1 | [Signup Form Validators Module](t05-Modules/t05-p01-signup-form-validators/) | Reusable modules and imports | Easy |
+| 5.2 | [Logistics Unit Conversion Module](t05-Modules/t05-p02-logistics-unit-conversion/) | Constants and `__name__` guard | Easy |
+| 5.3 | [E-Commerce Toolkit Package Layout](t05-Modules/t05-p03-ecommerce-toolkit/) | Packages and public APIs | Intermediate |
+| 5.4 | [Payment Provider Loader from Configuration](t05-Modules/t05-p04-payment-provider-loader/) | Dynamic imports | Intermediate |
+| 5.5 | [Fixing a Circular Import in a Banking Package](t05-Modules/t05-p05-banking-circular-import/) | Dependency direction and type-only imports | Hard |
+
+## Module Design Patterns
+
+| Need | Module feature | Example in this topic |
+| ---- | -------------- | --------------------- |
+| Share behavior between applications | Importable modules | Signup validators |
+| Reuse code and run it as a command | Main guard | Logistics unit conversion |
+| Organize a growing library | Packages and relative imports | E-commerce toolkit |
+| Select integrations from settings | Dynamic imports | Payment providers |
+| Resolve cyclic dependencies | Shared types or `TYPE_CHECKING` | Banking package |
+
+## How to Run
+
+Each problem is an independent `uv` workspace member. Run it from its own
+folder, for example:
+
+```bash
+cd t05-Modules/t05-p02-logistics-unit-conversion
+uv run python -m logistics.units 5 km
+```
+
+## Learning Outcomes
+
+- Reuse functions through well-defined modules and imports.
+- Keep imports free of command-line side effects.
+- Split libraries into packages with clear public APIs.
+- Dynamically load configured integrations.
+- Design module dependencies to avoid circular imports.
+
+---
+
 # Topic 4 — Functions
 
 ## Focus
