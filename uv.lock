@@ -8,24 +8,29 @@ resolution-markers = [
 
 [manifest]
 members = [
+    "bank",
     "card-fraud-velocity-detector",
     "cinema-seats",
     "composable-discount-rules-engine",
     "courier-rate",
     "delivery-route-waypoints-with-tuples",
+    "ecom",
     "electricity-bill",
     "employee-payslip",
     "forex-currency-converter",
     "hospital-opd-queue-manager",
     "in-stock-products",
     "log-analysis",
+    "logistics",
     "multi-channel-alert-dispatcher",
     "multi-warehouse-stock-consolidation",
     "patient-bmi-screening",
     "payment-validator",
+    "payments",
     "resilient-exchange-rate-client",
     "revenue-aggregation",
     "salary-revision",
+    "signup-form-validators",
     "social-network-follow-suggestions",
     "vendor-price",
 ]
@@ -100,6 +105,27 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/66/83/6607060659998f00afdea0d8375c1e6e2b7d515ab905090d9a5a02f48851/ast_serialize-0.13.1-cp39-abi3-win32.whl", hash = "sha256:4f98da562e5901d69c7dd30885594c5438f859edf354e9ac7517d188fb026c3a", size = 1131889, upload-time = "2026-10-17T00:04:12.953Z" },
     { url = "https://files.pythonhosted.org/packages/9f/6f/bafd6490fe7b355627fabe95f4417e3d02da93102c8552550eb9a0774e1e/ast_serialize-0.13.1-cp39-abi3-win_amd64.whl", hash = "sha256:ddf7cbc9c8abf70102c4a088efe154bb86bfb825b0a10e556d2b15972cf99bd7", size = 1171153, upload-time = "2026-10-17T00:04:14.362Z" },
     { url = "https://files.pythonhosted.org/packages/11/25/4235f4b375a67a37ac595bf478a5407a744eaf7b64113c1c3a5432b8d954/ast_serialize-0.13.1-cp39-abi3-win_arm64.whl", hash = "sha256:48f11d96c9ec71119612f8e79a8c55c12f2b136716d68347433c561d27a25f43", size = 1139035, upload-time = "2026-10-17T00:04:15.767Z" },
+]
+
+[[package]]
+name = "bank"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p05-banking-circular-import" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
 ]
 
 [[package]]
@@ -257,6 +283,27 @@ dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "ecom"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p03-ecommerce-toolkit" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -495,6 +542,27 @@ dev = [
 ]
 
 [[package]]
+name = "logistics"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p02-logistics-unit-conversion" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "multi-channel-alert-dispatcher"
 version = "0.1.0"
 source = { editable = "t04-Functions/t04-p03-multi-channel-alert-dispatcher" }
@@ -658,6 +726,27 @@ dev = [
 ]
 
 [[package]]
+name = "payments"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p04-payment-provider-loader" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "platformdirs"
 version = "4.14.9"
 source = { registry = "https://pypi.org/simple" }
@@ -813,6 +902,27 @@ dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "signup-form-validators"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p01-signup-form-validators" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
