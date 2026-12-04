@@ -1,0 +1,30 @@
+name: Supply Chain Audit
+
+on:
+  push:
+    branches:
+      - main
+      - feature/Virtual-environments-and-pip
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install hash-locked production dependencies
+        working-directory: t06-Virtual-environments-and-pip/t06-p05-supply-chain-security-audit
+        run: |
+          python -m venv .venv-production
+          .venv-production/bin/python -m pip install --require-hashes -r requirements.lock
+      - name: Audit production dependencies
+        working-directory: t06-Virtual-environments-and-pip/t06-p05-supply-chain-security-audit
+        run: |
+          python -m venv .venv-audit
+          .venv-audit/bin/python -m pip install pip-audit
+          .venv-audit/bin/python -m pip_audit -r requirements.lock

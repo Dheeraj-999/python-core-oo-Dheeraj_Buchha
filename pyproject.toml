@@ -29,6 +29,7 @@ members = [
     "t06-Virtual-environments-and-pip/t06-p02-reproducible-deployment-build",
     "t06-Virtual-environments-and-pip/t06-p03-runtime-and-dev-dependencies",
     "t06-Virtual-environments-and-pip/t06-p04-resolving-dependency-conflict",
+    "t06-Virtual-environments-and-pip/t06-p05-supply-chain-security-audit",
 ]
 
 [dependency-groups]
