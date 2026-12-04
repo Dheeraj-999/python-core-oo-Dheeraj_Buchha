@@ -20,6 +20,7 @@ members = [
     "t04-Functions/t04-p03-multi-channel-alert-dispatcher",
     "t04-Functions/t04-p04-composable-discount-rules-engine",
     "t04-Functions/t04-p05-resilient-exchange-rate-client",
+    "t05-Modules/t05-p01-signup-form-validators",
 ]
 
 [dependency-groups]
