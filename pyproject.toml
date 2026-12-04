@@ -25,6 +25,7 @@ members = [
     "t05-Modules/t05-p03-ecommerce-toolkit",
     "t05-Modules/t05-p04-payment-provider-loader",
     "t05-Modules/t05-p05-banking-circular-import",
+    "t06-Virtual-environments-and-pip/t06-p01-new-developer-onboarding-environment",
 ]
 
 [dependency-groups]
