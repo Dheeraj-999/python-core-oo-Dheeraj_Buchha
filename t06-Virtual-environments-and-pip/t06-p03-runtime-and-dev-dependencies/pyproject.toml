@@ -1,0 +1,33 @@
+[project]
+name = "dependency-groups-demo"
+version = "0.1.0"
+description = "Separate runtime dependencies from optional developer tools"
+readme = "README.md"
+authors = [
+    { name = "Dheeraj Buchha", email = "dheerajbuchha2000@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "requests>=2.32,<3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=9",
+    "ruff>=0.17",
+    "mypy>=2.4",
+]
+
+[project.scripts]
+compare-install-modes = "dependency_groups_demo:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "mypy>=2.4.1",
+    "ruff>=0.17.6",
+]
