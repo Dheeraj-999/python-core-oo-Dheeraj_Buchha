@@ -28,6 +28,7 @@ members = [
     "t06-Virtual-environments-and-pip/t06-p01-new-developer-onboarding-environment",
     "t06-Virtual-environments-and-pip/t06-p02-reproducible-deployment-build",
     "t06-Virtual-environments-and-pip/t06-p03-runtime-and-dev-dependencies",
+    "t06-Virtual-environments-and-pip/t06-p04-resolving-dependency-conflict",
 ]
 
 [dependency-groups]

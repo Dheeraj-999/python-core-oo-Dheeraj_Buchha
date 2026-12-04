@@ -14,6 +14,7 @@ members = [
     "composable-discount-rules-engine",
     "courier-rate",
     "delivery-route-waypoints-with-tuples",
+    "dependency-conflict-demo",
     "dependency-groups-demo",
     "ecom",
     "electricity-bill",
@@ -410,6 +411,27 @@ dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "dependency-conflict-demo"
+version = "0.1.0"
+source = { editable = "t06-Virtual-environments-and-pip/t06-p04-resolving-dependency-conflict" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
