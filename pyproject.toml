@@ -21,6 +21,7 @@ members = [
     "t04-Functions/t04-p04-composable-discount-rules-engine",
     "t04-Functions/t04-p05-resilient-exchange-rate-client",
     "t05-Modules/t05-p01-signup-form-validators",
+    "t05-Modules/t05-p02-logistics-unit-conversion",
 ]
 
 [dependency-groups]

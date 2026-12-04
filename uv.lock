@@ -19,6 +19,7 @@ members = [
     "hospital-opd-queue-manager",
     "in-stock-products",
     "log-analysis",
+    "logistics",
     "multi-channel-alert-dispatcher",
     "multi-warehouse-stock-consolidation",
     "patient-bmi-screening",
@@ -492,6 +493,27 @@ dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "logistics"
+version = "0.1.0"
+source = { editable = "t05-Modules/t05-p02-logistics-unit-conversion" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
