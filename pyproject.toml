@@ -23,6 +23,7 @@ members = [
     "t05-Modules/t05-p01-signup-form-validators",
     "t05-Modules/t05-p02-logistics-unit-conversion",
     "t05-Modules/t05-p03-ecommerce-toolkit",
+    "t05-Modules/t05-p04-payment-provider-loader",
 ]
 
 [dependency-groups]
