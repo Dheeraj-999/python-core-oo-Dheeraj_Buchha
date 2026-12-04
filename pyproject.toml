@@ -24,6 +24,7 @@ members = [
     "t05-Modules/t05-p02-logistics-unit-conversion",
     "t05-Modules/t05-p03-ecommerce-toolkit",
     "t05-Modules/t05-p04-payment-provider-loader",
+    "t05-Modules/t05-p05-banking-circular-import",
 ]
 
 [dependency-groups]
