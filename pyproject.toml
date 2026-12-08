@@ -35,6 +35,11 @@ members = [
     "t07-OO-Python-Class-and-Object/t07-p03-shopping-cart-shared-tax-configuration",
     "t07-OO-Python-Class-and-Object/t07-p04-parking-lot-management",
     "t07-OO-Python-Class-and-Object/t07-p05-money-value-object-billing-system",
+    "t08-Inheritance/t08-p01-vehicle-rental-pricing",
+    "t08-Inheritance/t08-p02-payroll-engineers-managers",
+    "t08-Inheritance/t08-p03-hospital-billing-mixins",
+    "t08-Inheritance/t08-p04-alerts-composition-refactor",
+    "t08-Inheritance/t08-p05-insurance-premium-template-method",
 ]
 
 [dependency-groups]
