@@ -1,0 +1,27 @@
+[project]
+name = "tax-calculators"
+version = "0.1.0"
+description = "Multi-country tax calculators registered by region and built on Money"
+readme = "README.md"
+authors = [
+    { name = "Dheeraj Buchha", email = "dheerajbuchha2000@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = ["money-value"]
+
+[project.scripts]
+tax-demo = "tax_calculators:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.10.1",
+    "mypy>=2.4.1",
+    "ruff>=0.17.6",
+]
+
+[tool.uv.sources]
+money-value = { workspace = true }

@@ -40,6 +40,11 @@ members = [
     "t08-Inheritance/t08-p03-hospital-billing-mixins",
     "t08-Inheritance/t08-p04-alerts-composition-refactor",
     "t08-Inheritance/t08-p05-insurance-premium-template-method",
+    "t09-Polymorphism/t09-p01-flooring-cost-estimator",
+    "t09-Polymorphism/t09-p02-checkout-payment-methods",
+    "t09-Polymorphism/t09-p03-report-exporters-abc-factory",
+    "t09-Polymorphism/t09-p04-airline-dynamic-pricing",
+    "t09-Polymorphism/t09-p05-multi-country-tax-calculators",
 ]
 
 [dependency-groups]
