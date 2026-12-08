@@ -50,6 +50,11 @@ members = [
     "t10-Dataclasses/t10-p03-order-validated-line-items",
     "t10-Dataclasses/t10-p04-application-config-loader",
     "t10-Dataclasses/t10-p05-event-sourced-account",
+    "t11-Exception-Handling/t11-p01-atm-withdrawal-flow",
+    "t11-Exception-Handling/t11-p02-safe-csv-upload-processing",
+    "t11-Exception-Handling/t11-p03-consistent-api-error-responses",
+    "t11-Exception-Handling/t11-p04-bulk-customer-import",
+    "t11-Exception-Handling/t11-p05-order-fulfillment-saga",
 ]
 
 [dependency-groups]
