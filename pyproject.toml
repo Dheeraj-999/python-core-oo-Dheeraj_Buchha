@@ -45,6 +45,11 @@ members = [
     "t09-Polymorphism/t09-p03-report-exporters-abc-factory",
     "t09-Polymorphism/t09-p04-airline-dynamic-pricing",
     "t09-Polymorphism/t09-p05-multi-country-tax-calculators",
+    "t10-Dataclasses/t10-p01-retail-product-catalog",
+    "t10-Dataclasses/t10-p02-patient-record-safe-defaults",
+    "t10-Dataclasses/t10-p03-order-validated-line-items",
+    "t10-Dataclasses/t10-p04-application-config-loader",
+    "t10-Dataclasses/t10-p05-event-sourced-account",
 ]
 
 [dependency-groups]

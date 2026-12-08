@@ -15,6 +15,7 @@ members = [
     "checkout-payments",
     "cinema-seats",
     "composable-discount-rules-engine",
+    "config-loader",
     "courier-rate",
     "delivery-route-waypoints-with-tuples",
     "dependency-conflict-demo",
@@ -23,6 +24,7 @@ members = [
     "electricity-bill",
     "employee-directory",
     "employee-payslip",
+    "event-sourcing",
     "flooring-cost",
     "forex-currency-converter",
     "hospital-billing",
@@ -35,11 +37,14 @@ members = [
     "multi-channel-alert-dispatcher",
     "multi-warehouse-stock-consolidation",
     "onboarding-environment",
+    "order-validator",
     "parking-lot",
     "patient-bmi-screening",
+    "patient-record",
     "payment-validator",
     "payments",
     "payroll",
+    "product-catalog",
     "report-exporters",
     "reproducible-build",
     "resilient-exchange-rate-client",
@@ -489,6 +494,27 @@ dev = [
 ]
 
 [[package]]
+name = "config-loader"
+version = "0.1.0"
+source = { editable = "t10-Dataclasses/t10-p04-application-config-loader" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "courier-rate"
 version = "0.1.0"
 source = { editable = "t01-python-syntax-dynamic-typing-type-hints/t01-p04-type-safe-courier-rate-calculator" }
@@ -702,6 +728,27 @@ dev = [
     { name = "black", specifier = ">=26.10.1" },
     { name = "mypy", specifier = ">=2.4.1" },
     { name = "pytest", specifier = ">=9.2.0" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "event-sourcing"
+version = "0.1.0"
+source = { editable = "t10-Dataclasses/t10-p05-event-sourced-account" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
     { name = "ruff", specifier = ">=0.17.6" },
 ]
 
@@ -1238,6 +1285,27 @@ dev = [
 ]
 
 [[package]]
+name = "order-validator"
+version = "0.1.0"
+source = { editable = "t10-Dataclasses/t10-p03-order-validated-line-items" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
 name = "packageurl-python"
 version = "0.17.6"
 source = { registry = "https://pypi.org/simple" }
@@ -1289,6 +1357,27 @@ wheels = [
 name = "patient-bmi-screening"
 version = "0.1.0"
 source = { editable = "t04-Functions/t04-p02-patient-bmi-screening" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
+]
+
+[[package]]
+name = "patient-record"
+version = "0.1.0"
+source = { editable = "t10-Dataclasses/t10-p02-patient-record-safe-defaults" }
 
 [package.dev-dependencies]
 dev = [
@@ -1459,6 +1548,27 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/bf/db/7fc19e6f2dc92a966727031389fc2e08b558f0f25eb7403c1119ad4713cd/pluggy-1.7.0.tar.gz", hash = "sha256:d1eaa46ebb595891b860ab086b4d09c8588af65ebd4361b8e8f4bb8920b90ba8", size = 123304, upload-time = "2026-10-15T09:50:58.343Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/40/9e/2b38731e0fc536806f16490e1a12d7f0dc2a1235aa8cc07bcc75416a7daa/pluggy-1.7.0-py3-none-any.whl", hash = "sha256:7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec", size = 27082, upload-time = "2026-10-15T09:50:56.808Z" },
+]
+
+[[package]]
+name = "product-catalog"
+version = "0.1.0"
+source = { editable = "t10-Dataclasses/t10-p01-retail-product-catalog" }
+
+[package.dev-dependencies]
+dev = [
+    { name = "black" },
+    { name = "mypy" },
+    { name = "ruff" },
+]
+
+[package.metadata]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "black", specifier = ">=26.10.1" },
+    { name = "mypy", specifier = ">=2.4.1" },
+    { name = "ruff", specifier = ">=0.17.6" },
 ]
 
 [[package]]
