@@ -32,6 +32,7 @@ members = [
     "t06-Virtual-environments-and-pip/t06-p05-supply-chain-security-audit",
     "t07-OO-Python-Class-and-Object/t07-p01-savings-account-basics",
     "t07-OO-Python-Class-and-Object/t07-p02-employee-directory-record",
+    "t07-OO-Python-Class-and-Object/t07-p03-shopping-cart-shared-tax-configuration",
 ]
 
 [dependency-groups]
