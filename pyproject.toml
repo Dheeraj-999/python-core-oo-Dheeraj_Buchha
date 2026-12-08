@@ -30,6 +30,7 @@ members = [
     "t06-Virtual-environments-and-pip/t06-p03-runtime-and-dev-dependencies",
     "t06-Virtual-environments-and-pip/t06-p04-resolving-dependency-conflict",
     "t06-Virtual-environments-and-pip/t06-p05-supply-chain-security-audit",
+    "t07-OO-Python-Class-and-Object/t07-p01-savings-account-basics",
 ]
 
 [dependency-groups]
